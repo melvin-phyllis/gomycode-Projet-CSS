@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio</title>
+</head>
+<body >
+    <!-- Barre de navigation principale -->
+    <nav>
+        <ul type="square">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- Section d'accueil-->
+    <header id="home">
+        <h2>HOME</h2>
+        <figure>
+            <img src="images/beau-jeune-afro-americain-avec-tshirt-kaki (1).jpg" alt="Personne afro" class="Personne" width="300px" height="">
+            <figcaption class="text">Etudiant en informatique  à l'<span style="color: red">Université Virtuelle de Côte d’Ivoire</span>. <br> Futur Developpeur full-stack. Découvrez mes projets !</figcaption>
+        </figure>
+    </header>   
+
+    <main>
+        
+        <!-- Barre de navigation principale -->
+        <section id="about">
+            <h2>ABOUT</h2>
+            <div class="content" >
+                <p class="content_txt">
+                Développeur d'applications et de services numériques, passionné par les technologies depuis mon plus jeune âge. <br>
+               Je conçois des solutions numériques modernes, fonctionnelles et adaptées aux besoins des utilisateurs. <br>
+                Grâce à ma maîtrise des outils de développement d’applications, d’e-services et d'interfaces intuitives,<br>
+                je m'engage à créer des solutions performantes, sécurisées et évolutives. <br>
+                Qu’il s’agisse de développer une application mobile, un service web , j’apporte une attention particulière à l’expérience utilisateur et à la qualité du code.
+              </p>
+             <iframe 
+                width="400" height="315" 
+                src="https://www.youtube.com/embed/5mH1QfeK7Z8" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allow="accelerometer; autoplay" 
+                allowfullscreen>
+             </iframe>
+             <p class="text">cette video décrit mieux mon metier de developpeur </p>
+            </div>
+
+            
+        </section>
+
+        <!-- Section Projets-->
+        <section id="work">
+            <h2>WORK</h2>
+            <div class="content" >
+                <p class="content_txt">
+                    Au fil de mon parcours, j’ai travaillé sur de nombreux projets concrets qui m'ont permis de renforcer mes compétences techniques et de consolider mes acquis. <br>
+                    Ces expériences pratiques m'ont aidé à mieux comprendre les besoins des utilisateurs, à résoudre des problèmes complexes et à développer des solutions efficaces. <br>
+                    Parmi ces projets, on peut citer :
+                </p>
+                <ul>
+                    <li><b>Création de sites web dynamiques :</b> Conception de sites interactifs en HTML, CSS, JavaScript et PHP, avec une attention particulière à l’expérience utilisateur et à l’accessibilité.</li>
+                    
+                    <li><b>Développement d’un site e-commerce simplifié :</b> Mise en place d’une plateforme d’achat en ligne avec panier, gestion des commandes et base de données MySQL. Intégration de fonctionnalités essentielles comme l’inscription client, l’authentification et le paiement simulé.</li>
+                    
+                    <li><b>Interface d’administration personnalisée :</b> Création d’un tableau de bord sécurisé permettant la gestion complète des produits : ajout, modification, suppression, et aperçu en temps réel. Utilisation de formulaires avancés et de validations côté serveur.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- Section resume -->
+        <section id="resume">
+            <h2>RESUME</h2>
+            <div class="content" >
+                <!-- Tableau des formations et expériences -->
+                <table >
+                    <thead>
+                        <tr>
+                            <th>Année</th>
+                            <th>Formation / Expérience</th>
+                            <th>Détails</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2023 - 2024</td>
+                            <td>Développeur Web - Formation OpenClassrooms</td>
+                            <td>Apprentissage de HTML, CSS, JavaScript, PHP, MySQL, projets pratiques et évaluation finale.</td>
+                        </tr>
+                        <tr>
+                            <td>2025</td>
+                            <td>Certificat Développement Front-End Cousera</td>
+                            <td>Création d’une application web interne, responsive design, utilisation de GitHub et Figma.</td>
+                        </tr>
+                        <tr>
+                            <td>2021</td>
+                            <td>Licence Informatique - Université Uvci</td>
+                            <td>Algorithmes, bases de données, structures de données, programmation orientée objet.</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Pour détendre l'atmosphère</p>
+                <audio controls autoplay>
+                    <source src="audio/22239565-d18b-430f-8064-f3d7c5b9b388-mp3.mp3" type="audio/mp3">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </section>
+
+        <!-- Section Contact avec formulaire -->
+        <section id="contact">
+            <h2>CONTACT</h2>
+            <div class="content" >
+                <p><b>Email :</b> melvin*****@gmail.com</p>
+                <p><b>Téléphone :</b> +225 01 71 ** ** **</p>
+
+                <form action="mailto:monadresse@example.com" method="post" enctype="text/plain">
+                    <label for="nom">Nom :</label><br>
+                    <input type="text" id="nom" name="nom"><br>
+
+                    <label for="email">Email :</label><br>
+                    <input type="email" id="email" name="email"><br>
+
+                    <label for="message">Message :</label><br>
+                    <textarea id="message" name="message" rows="38" cols="100"></textarea><br>
+
+                    <input type="submit" value="Envoyer">
+                </form>
+            </div>
+            
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <div >
+            <p>&copy; 2025 Mon Portfolio — Tous droits réservés.</p>
+            <p><a href="#home"> Retour en haut de la page</a></p>
+        </div>
+        
+    </footer>
+
+</body>
+</html>

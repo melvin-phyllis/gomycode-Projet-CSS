@@ -1,0 +1,93 @@
+body {
+  font-family: 'Roboto';
+  background-color: #000000;
+  color: aliceblue;
+}
+
+figure {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row-reverse;
+  gap: 20px;
+  height: 840px;
+  text-align: center;
+}
+
+nav ul {
+  text-align: right;
+}
+
+nav ul li {
+  display: inline;
+  font-size: 30px;
+  margin: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+nav ul li a:hover {
+  color: rgb(124, 82, 82);
+  
+}
+
+
+.Personne {
+  border-radius: 50%;
+  text-align: left;
+}
+
+header h2,
+main h2 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+  font-size: 63.42px;
+  text-align: center;
+  color: rgb(112, 97, 97);
+}
+
+#work ul li {
+  font-size: 25px;
+}
+
+.content {
+  width: 1100px;
+  height: 690px;
+  text-align: center;
+}
+
+main section,
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 100px;
+}
+
+section .content_txt,
+.text {
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  color: #E1E1E1;
+  font-size: 30px;
+}
+
+#resume table {
+    border: 2px solid blanchedalmond;
+    height: 500px;
+    text-align: center;
+}
+#resume table td{
+    border: 1px solid blanchedalmond;
+}
+
+footer {
+  font-size: 30px;
+  text-align: center;
+}
